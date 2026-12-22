@@ -8,8 +8,20 @@
 </head>
 <body>
 	<div class="header">
-		<h1>blog mancer</h1>
-		<p>bullshit from my mind</p>
+		<div class="title">
+			<h1>blog mancer</h1>
+			<p>bullshit from my mind</p>
+		</div>
+		<div class="menu">
+			<div class="nav">
+				<ul>
+					<li><a href="index.php">home</a></li>
+					<li><a href="#">account</a></li>
+					<li><a href="#">login</a></li>
+				</ul>
+			</div>
+
+		</div>
 	</div>
 	<div class="content">
 		<div class="left">
@@ -27,6 +39,9 @@
 		<div class="right">
 			<h1>hi</h1>
 		</div>
+	</div>
+	<div class="footer">
+		<h5>hi im the footer... feet?</h5>
 	</div>
 </body>
 </html>
