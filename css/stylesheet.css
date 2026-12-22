@@ -1,0 +1,46 @@
+:root {
+	--primary-color-1: #de85ff;
+	--primary-color-2: #e292ff;
+	--primary-color-3: #e59fff;
+	--primary-color-4: #e9acff;
+	--primary-color-5: #edb8ff;
+	--primary-color-6: #f0c4ff;
+
+	--surface-color-1: #121212;
+	--surface-color-2: #252525;
+	--surface-color-3: #393939;
+	--surface-color-4: #4f4f4f;
+	--surface-color-5: #666;
+	--surface-color-6: #7d7d7d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+	padding: 0px;
+	background-color: var(--surface-color-2);
+	color: white;
+}
+.header {
+	background-color: var(--surface-color-6);
+}
+
+.content {
+	display: flex;
+	.left {
+		padding: 15px;
+		width: 10%;
+	}
+	.main {
+		padding: 15px;
+		width: 60%;
+	}
+	.right {
+		padding: 15px;
+		width: 30%;
+	}
+}
